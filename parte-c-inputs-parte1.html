@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Parte C - Elementos de Formulário (Parte 1)</title>
+</head>
+<body>
+    <h1>Elementos de Formulário HTML (Parte 1)</h1>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+        <!-- type="color": Exibe um seletor visual de cores. Retorna valor hexadecimal. -->
+        <label for="cor">Cor favorita:</label>
+        <input type="color" id="cor" name="cor" value="#0080ff"><br><br>
+
+        <!-- type="date": Seletor de data (ano-mês-dia). Propriedades min e max limitam o período. -->
+        <label for="nascimento">Data de nascimento:</label>
+        <input type="date" id="nascimento" name="nascimento" min="1900-01-01" max="2026-12-31"><br><br>
+
+        <!-- type="datetime-local": Seletor combinado de data e hora sem fuso horário. -->
+        <label for="agendamento">Data e hora da consulta:</label>
+        <input type="datetime-local" id="agendamento" name="agendamento"><br><br>
+
+        <!-- type="email": Valida se o texto possui formato de e-mail. 'multiple' permite vários separados por vírgula. -->
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" placeholder="usuario@dominio.com" multiple><br><br>
+
+        <!-- type="file": Abre o explorador de arquivos. 'accept' filtra os tipos permitidos. -->
+        <label for="arquivo">Enviar currículo (PDF ou imagem):</label>
+        <input type="file" id="arquivo" name="arquivo" accept=".pdf, image/*" multiple><br><br>
+
+        <!-- type="hidden": Campo oculto na tela, mas enviado no formulário (usado para IDs ou tokens de segurança). -->
+        <input type="hidden" name="id_usuario" value="98765">
+
+        <!-- type="image": Usa uma imagem como botão de envio (submit). Requer 'src' e 'alt'. -->
+        <p>Clique na imagem abaixo para enviar:</p>
+        <input type="image" src="https://placeholder.com" alt="Botão Enviar" width="120" height="40">
+    </form>
+</body>
+</html>

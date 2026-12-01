@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Parte E - Atributos de Formulário e Entrada</title>
+</head>
+<body>
+    <h1>Atributos de Formulário e Campos de Entrada</h1>
+
+    <!-- 
+      Atributos do <form>:
+      - action: Endereço de destino que processará os dados.
+      - method: Método HTTP ('post' oculta os dados na requisição; 'get' anexa na URL).
+      - target: '_blank' abre o resultado do envio em uma nova aba.
+      - autocomplete: 'on' permite que o navegador sugira dados salvos anteriormente.
+    -->
+    <form action="/processar-cadastro" method="post" target="_blank" autocomplete="on">
+
+        <!-- value e readonly: O valor já vem preenchido e não pode ser alterado, mas é enviado ao servidor. -->
+        <label for="codigo">Código da Matrícula (Readonly):</label>
+        <input type="text" id="codigo" name="codigo" value="MAT-2026" readonly><br><br>
+
+        <!-- disabled: Campo bloqueado e ignorado no envio do formulário. -->
+        <label for="status">Status do Sistema (Disabled):</label>
+        <input type="text" id="status" name="status" value="Inativo" disabled><br><br>
+
+        <!-- autofocus e required: Recebe o foco ao abrir a página e impede o envio se estiver vazio. -->
+        <label for="nome">Nome Completo (Autofocus e Required):</label>
+        <input type="text" id="nome" name="nome" required autofocus autocomplete="name"><br><br>
+
+        <!-- size, maxlength e placeholder: Largura visual de 15 caracteres, limite de 11 dígitos e texto de dica. -->
+        <label for="cpf">CPF (Size, Maxlength e Placeholder):</label>
+        <input type="text" id="cpf" name="cpf" size="15" maxlength="11" placeholder="Apenas números"><br><br>
+
+        <!-- min e max: Restringe o valor numérico entre 18 e 99. -->
+        <label for="idade">Idade (Min 18, Max 99):</label>
+        <input type="number" id="idade" name="idade" min="18" max="99"><br><br>
+
+        <!-- multiple: Permite anexar vários arquivos simultaneamente. -->
+        <label for="documentos">Anexar Documentos (Multiple):</label>
+        <input type="file" id="documentos" name="documentos" multiple><br><br>
+
+        <button type="submit">Cadastrar</button>
+    </form>
+</body>
+</html>
