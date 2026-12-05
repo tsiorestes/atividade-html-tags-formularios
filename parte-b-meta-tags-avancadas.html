@@ -28,8 +28,41 @@
     <title>Parte B - Meta Tags Avançadas</title>
 </head>
 <body>
-    <h1>Exemplo de Meta Tags de Segurança, SEO e Aparência</h1>
+    <h1>Exemplo de Meta Tags de Segurança, SEO e Aparência ("<"head">")</h1>
     <p>Verifique o código dentro da tag <code>&lt;head&gt;</code> para ler os comentários explicativos.</p>
+
+    <br>
+    <p> Referrer: Envia a origem completa apenas para o mesmo site e apenas o domínio para sites externos seguros. </p>
+    <p> "<"meta name="referrer" content="strict-origin-when-cross-origin" ">" </p>
+    <br>    
+
+    <p> Content-Security-Policy: Permite carregar recursos (scripts, estilos, imagens) apenas do próprio domínio ('self'). </p>
+    <p> "<"meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https:;" ">" </p>
+    <br>        
+
+    <p> Robots: Autoriza os buscadores a indexar esta página e seguir os links contidos nela. </p>
+    <p> "<"meta name="robots" content="index, follow" ">" </p>
+    <br>    
+
+    <p> Keywords: Palavras-chave relacionadas ao tema da página. </p>
+    <p> "<"meta name="keywords" content="HTML5, Meta Tags, SEO, Segurança Web, Desenvolvimento" ">" </p>
+    <br>    
+
+    <p> Theme-color: Pinta a barra superior do navegador mobile com a cor especificada. </p>
+    <p> "<"meta name="theme-color" content="#1e3a8a" ">" </p>
+    <br>    
+
+    <p> Color-scheme: Informa que a página suporta tanto o modo claro quanto o modo escuro do sistema. </p>
+    <p> "<"meta name="color-scheme" content="light dark" ">" </p>
+    <br>    
+
+    <p> Favicon: Define o ícone exibido na aba do navegador (usa a tag link). </p>
+    <p> "<"link rel="icon" type="image/png" href="favicon.png" ">" </p>     
+    <br>
+
+    <p> Inspecione o código-fonte desta página (Ctrl+U ou F12) para visualizar as tags dentro da seção <code>&lt;head&gt;</code>.</p>       
+    
+
 
     <footer>
         <nav aria-label="Navegação entre páginas">
